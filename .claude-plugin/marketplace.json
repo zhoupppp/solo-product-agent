@@ -1,0 +1,18 @@
+{
+  "name": "solo-product-agent",
+  "description": "AI product development agents for one-person companies. Product-first, not code-first.",
+  "owner": {
+    "name": "Solo Product Agent"
+  },
+  "plugins": [
+    {
+      "name": "solo-product-agent",
+      "source": "../",
+      "description": "7+1 AI agents guiding solo founders from idea validation to launch. Designed for non-technical product builders.",
+      "version": "2.0.0",
+      "category": "productivity",
+      "tags": ["product-development", "solo-founder", "non-technical", "pmf", "one-person-company"],
+      "license": "MIT"
+    }
+  ]
+}
