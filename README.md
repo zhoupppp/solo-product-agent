@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/<owner>/solo-product-agent/stargazers"><img src="https://img.shields.io/github/stars/<owner>/solo-product-agent?style=flat-square&color=7c3aed" alt="Stars"/></a>
-  <a href="https://github.com/<owner>/solo-product-agent/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/zhoupppp/solo-product-agent/stargazers"><img src="https://img.shields.io/github/stars/zhoupppp/solo-product-agent?style=flat-square&color=7c3aed" alt="Stars"/></a>
+  <a href="https://github.com/zhoupppp/solo-product-agent/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License"/></a>
   <img src="https://img.shields.io/badge/Claude_Code-compatible-7c3aed?style=flat-square" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/for-non--technical_founders-orange?style=flat-square" alt="Non-technical"/>
 </p>
@@ -67,7 +67,7 @@ For solo founders without a technical background, the hard part isn't the code. 
 
 ```bash
 # Step 1: Register the marketplace
-/plugin marketplace add <owner>/solo-product-agent
+/plugin marketplace add zhoupppp/solo-product-agent
 
 # Step 2: Install
 /plugin install solo-product-agent@solo-product-agent
@@ -265,7 +265,7 @@ Ways to contribute:
 
 If Solo Product Agent has been useful, a ⭐ helps others find it.
 
-[![Star History Chart](https://api.star-history.com/svg?repos=<owner>/solo-product-agent&type=Date)](https://star-history.com/#<owner>/solo-product-agent&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=zhoupppp/solo-product-agent&type=Date)](https://star-history.com/#zhoupppp/solo-product-agent&Date)
 
 ---
 

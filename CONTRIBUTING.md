@@ -11,7 +11,7 @@ The most valuable contributions are improvements based on real usage. If an agen
 Real-world examples in `examples/` help new users understand what to expect. Add a new file following the existing format.
 
 ### Fix Issues
-Check the [issue tracker](https://github.com/<owner>/solo-product-agent/issues) for open bugs or improvement requests.
+Check the [issue tracker](https://github.com/zhoupppp/solo-product-agent/issues) for open bugs or improvement requests.
 
 ### Translate
 The README is available in English and Chinese. Translations to other languages are welcome — add `README-[lang].md` and link it from the main README.

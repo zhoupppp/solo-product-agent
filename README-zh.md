@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/<owner>/solo-product-agent/stargazers"><img src="https://img.shields.io/github/stars/<owner>/solo-product-agent?style=flat-square&color=7c3aed" alt="Stars"/></a>
+  <a href="https://github.com/zhoupppp/solo-product-agent/stargazers"><img src="https://img.shields.io/github/stars/zhoupppp/solo-product-agent?style=flat-square&color=7c3aed" alt="Stars"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License"/></a>
   <img src="https://img.shields.io/badge/Claude_Code-兼容-7c3aed?style=flat-square" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/适合-非技术创始人-orange?style=flat-square" alt="非技术"/>
@@ -67,7 +67,7 @@
 
 ```bash
 # 第一步：注册插件市场
-/plugin marketplace add <owner>/solo-product-agent
+/plugin marketplace add zhoupppp/solo-product-agent
 
 # 第二步：安装插件
 /plugin install solo-product-agent@solo-product-agent
